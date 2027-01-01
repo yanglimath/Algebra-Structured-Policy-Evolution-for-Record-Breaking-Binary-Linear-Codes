@@ -1,0 +1,20 @@
+NVIDIA A100-SXM4-40GB, 8.0, 40960 MiB
+Verified P64x186 (64x186) and cert_k62_ext_a_z30.cu!
+SELF-TEST wA=0 target=75: nB=15310982 leaves=15310982 minw=63 found=1 (hit=0x0,0x1041041,w=71)
+wA= 0 wB<=14 nA= 15310982 leaves=       15310982 minw=63 found=0
+wA= 1 wB<=13 nA=        1 leaves=      313889477 minw=63 found=0
+wA= 2 wB<=12 nA=       15 leaves=     2911944405 minw=63 found=0
+wA= 3 wB<=11 nA=      136 leaves=    14638550672 minw=63 found=0
+wA= 4 wB<=10 nA=      917 leaves=    48609346534 minw=63 found=0
+wA= 5 wB<= 9 nA=     4751 leaves=   109102377337 minw=63 found=0
+wA= 6 wB<= 8 nA=    19811 leaves=   171502578907 minw=63 found=0
+wA= 7 wB<= 7 nA=    67860 leaves=   190280254320 minw=63 found=0
+wA= 8 wB<= 6 nA=   195143 leaves=   149911194316 minw=63 found=0
+wA= 9 wB<= 5 nA=   476913 leaves=    83191272981 minw=63 found=0
+wA=10 wB<= 4 nA=  1001603 leaves=    31982185393 minw=63 found=0
+wA=11 wB<= 3 nA=  1820910 leaves=     8241438660 minw=63 found=0
+wA=12 wB<= 2 nA=  2883289 leaves=     1343612674 minw=63 found=0
+wA=13 wB<= 1 nA=  3991995 leaves=      123751845 minw=67 found=0
+wA=14 wB<= 0 nA=  4847637 leaves=        4847637 minw=67 found=0
+DONE grand_leaves=812172556140 expected=812172556140 exact_match=YES minw_U=63 elapsed=268.25s
+CERTIFIED: K62_ext_A=[246, 63, 63]_2 and K62_ext_A_247=[247, 63, 64]_2! (minw_U=63)

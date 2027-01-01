@@ -1,0 +1,22 @@
+Tesla T4, 7.5, 15360 MiB
+Compiling E36 v3 for -arch=sm_75
+Verified E36 P64x186 (64x186) and cert_e36_z30_v3.cu!
+HOST WITNESS CHECK vA=0 vB=0x9249249: min_N16_wt=64 (expected 64)
+SELF-TEST wA=0 target=64: nB=15310981 leaves=15310981 minw=64 found=1 hit_vB=0x9249249
+wA= 0 wB<=14 nA=15310981 leaves=     15310981 minw=64 found=0
+wA= 1 wB<=13 nA=       1 leaves=    313889477 minw=60 time=0.14s
+wA= 2 wB<=12 nA=      15 leaves=   2911944405 minw=62 time=0.36s
+wA= 3 wB<=11 nA=     136 leaves=  14638550672 minw=60 time=1.51s
+wA= 4 wB<=10 nA=     917 leaves=  48609346534 minw=60 time=5.01s
+wA= 5 wB<= 9 nA=    4751 leaves= 109102377337 minw=60 time=11.33s
+wA= 6 wB<= 8 nA=   19811 leaves= 171502578907 minw=60 time=18.10s
+wA= 7 wB<= 7 nA=   67860 leaves= 190280254320 minw=60 time=20.55s
+wA= 8 wB<= 6 nA=  195143 leaves= 149911194316 minw=60 time=16.74s
+wA= 9 wB<= 5 nA=  476913 leaves=  83191272981 minw=60 time=9.89s
+wA=10 wB<= 4 nA= 1001603 leaves=  31982185393 minw=60 time=4.49s
+wA=11 wB<= 3 nA= 1820910 leaves=   8241438660 minw=62 time=2.05s
+wA=12 wB<= 2 nA= 2883289 leaves=   1343612674 minw=62 time=1.67s
+wA=13 wB<= 1 nA= 3991995 leaves=    123751845 minw=66 time=1.93s
+wA=14 wB<= 0 nA= 4847637 leaves=      4847637 minw=72 time=2.28s
+DONE grand_leaves=812172556139 expected=812172556139 exact_match=YES minw=60 elapsed=103.48s
+CERTIFIED: E36 has exact parameters [246, 64, 60]_2!

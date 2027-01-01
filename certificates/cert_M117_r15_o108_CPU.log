@@ -1,0 +1,7 @@
+Case0 (z>=4):     leaves=       1392300 minw=64 found=0 (0.00s)
+Case1 (z=3,t>=2): leaves=       4455360 minw=64 found=0 (0.01s)
+Case2 (z=2,t>=4): leaves=     167553360 minw=60 found=0 (0.17s)
+Case3 (z=1,t>=6): leaves=    2277849600 minw=60 found=0 (0.34s)
+Case4 (z=0,t>=8): leaves=   11770787808 minw=60 found=0 (1.76s)
+DONE grand=14222038428 expected=14222038428 exact_match=YES minw_seen=60 elapsed=2.29s
+CERTIFIED: [234, 60, >=60]_2 (EXACT ZERO-GAP!)
