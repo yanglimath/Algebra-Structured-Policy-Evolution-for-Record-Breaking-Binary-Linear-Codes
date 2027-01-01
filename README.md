@@ -32,7 +32,7 @@ Further improved over related literature:
 
 Entry numbers (`No. i`) refer to the current `generator_matrices_408_codes.txt` and are updated whenever new entries are inserted; each release snapshot remains permanently traceable via its commit link.
 
-- **v1.2 (2027-01-01, 23:18 UTC+8)**: Added 43 improved binary linear codes (`No. 311`–`No. 339`, `No. 348`, `No. 352`, `No. 355`, `No. 357`, `No. 381`, `No. 388`, `No. 394`, `No. 399`–`No. 400`, `No. 404`–`No. 408`), bringing the total to 408 codes.
+- **v1.2 (2027-01-01, 23:18 UTC+8)**: Added 43 improved binary linear codes (`No. 311`–`No. 339`, `No. 348`, `No. 352`, `No. 355`, `No. 357`, `No. 381`, `No. 388`, `No. 394`, `No. 399`–`No. 400`, `No. 404`–`No. 408`; commit [`8e33407`](https://github.com/yanglimath/Algebra-Structured-Policy-Evolution-for-Record-Breaking-Binary-Linear-Codes/commit/8e3340758faf2011f29b912ea0d7809919c8cb32)), bringing the total to 408 codes.
 - **v1.1 (2026-12-31, 04:53 UTC+8)**: Added 46 improved binary linear codes (`No. 1`–`No. 5`, `No. 358`–`No. 380`, `No. 382`–`No. 387`, `No. 389`–`No. 393`, `No. 395`–`No. 398`, `No. 401`–`No. 403`; commit [`da70a62`](https://github.com/yanglimath/Algebra-Structured-Policy-Evolution-for-Record-Breaking-Binary-Linear-Codes/commit/da70a6220778e852d53eb60e325661e567187175)), bringing the total to 365 codes.
 - **v1.0 (2026-12-29)**: Initial release of 319 improved binary linear codes (`No. 6`–`No. 310`, `No. 340`–`No. 347`, `No. 349`–`No. 351`, `No. 353`–`No. 354`, `No. 356`; commit [`c350aaa`](https://github.com/yanglimath/Algebra-Structured-Policy-Evolution-for-Record-Breaking-Binary-Linear-Codes/commit/c350aaa5c936bafd8a6447b3927875398ecca8a0)).
 
