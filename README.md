@@ -2,7 +2,7 @@
 
 This repository provides the generator matrix data for the paper *"Algebra-Structured Policy Evolution for Record-Breaking Binary Linear Codes"*.
 
-`generator_matrices_408_codes.txt` contains generator matrices for 408 binary linear codes improving the lower bounds in [G2026]. Each entry has header `#### No. i  [n, k, >=d]_2  vs  [n, k, d_table]_2`, where `>=d` is our lower bound and `d_table` is the lower bound in [G2026]. Verification files for `No. 339` (`[219, 63, 52]_2`), `No. 357` (`[234, 60, 60]_2`), `No. 403` (`[246, 62, 64]_2`), `No. 405` (`[246, 64, 60]_2`), and `No. 408` (`[247, 63, 64]_2`) are provided in `certificates/`.
+`generator_matrices_408_codes.txt` contains generator matrices for 408 binary linear codes improving the lower bounds in [G2026]. Each entry has header `#### No. i  [n, k, d]_2  vs  [n, k, d_table]_2` when the minimum distance `d` is determined exactly, or `#### No. i  [n, k, >=d]_2  vs  [n, k, d_table]_2` when `>=d` is a lower bound obtained from propagation rules; `d_table` is the lower bound in [G2026].
 
 We are continuously updating these records. We also note that some of these parameters have been independently obtained via different methods before or after the release of this repository, and more details will be provided in the next version. Feel free to contact us for discussion at yanglimath@163.com.
 
